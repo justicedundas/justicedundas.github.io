@@ -1,0 +1,19 @@
+---
+layout: default
+title: By Topic
+permalink: /topics/
+---
+<p class="intro">Papers grouped by subject. A paper may appear under more than one heading.</p>
+{%- assign papers = site.papers | sort: "date" | reverse -%}
+{%- assign topics = papers | map: "topics" | join: "|" | split: "|" | uniq | sort -%}
+{%- for topic in topics %}
+{%- if topic == "" %}{% continue %}{% endif %}
+<h2 class="sec">{{ topic }}</h2>
+<div class="list">
+{%- for paper in papers %}
+{%- if paper.topics contains topic %}
+{% include paper-entry.html paper=paper show_year=true %}
+{%- endif %}
+{%- endfor %}
+</div>
+{%- endfor %}

@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<p class="intro">{{ site.description }}</p>
+
+<h2 class="sec">Collected Papers</h2>
+
+{%- assign papers = site.papers | sort: "date" | reverse -%}
+{%- assign years = papers | group_by_exp: "p", "p.date | date: '%Y'" -%}
+{%- for year in years %}
+<div class="year">
+  <div class="y">{{ year.name }}</div>
+  <div>
+    {%- for paper in year.items %}
+    {% include paper-entry.html paper=paper %}
+    {%- endfor %}
+  </div>
+</div>
+{%- endfor %}
+{%- if papers.size == 0 %}
+<p class="intro">No papers yet. Add one to the <code>_papers</code> folder.</p>
+{%- endif %}

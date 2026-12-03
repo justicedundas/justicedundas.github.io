@@ -1,0 +1,40 @@
+---
+layout: default
+---
+<article class="paper">
+  <header class="paper-head">
+    <div class="cat">
+      {%- if page.topics %}{{ page.topics | join: " · " }}{% endif -%}
+      {%- if page.book %} &middot; {{ page.book }}{% endif -%}
+    </div>
+    <h1>{{ page.title }}</h1>
+    {%- if page.subtitle %}<p class="sub">{{ page.subtitle }}</p>{% endif %}
+    <p class="by"><b>{{ site.author.name }}</b> &nbsp;&middot;&nbsp; {{ page.date | date: "%B %Y" }}{% if page.pages %} &nbsp;&middot;&nbsp; {{ page.pages }} pages{% endif %}{% if page.revised %} &nbsp;&middot;&nbsp; revised {{ page.revised | date: "%B %Y" }}{% endif %}</p>
+    <div class="actions">
+      {%- if page.pdf %}<a class="btn primary" href="{{ page.pdf | relative_url }}">Download PDF</a>{% endif %}
+      <a class="btn" href="#cite">Cite</a>
+    </div>
+  </header>
+
+  {%- if page.abstract %}
+  <section class="abstract">
+    <div class="lbl">Abstract</div>
+    <p>{{ page.abstract }}</p>
+    {%- if page.keywords %}<div class="kw"><i>Keywords:</i> {{ page.keywords | join: ", " }}</div>{% endif %}
+  </section>
+  {%- endif %}
+
+  <div class="body">
+    {{ content }}
+  </div>
+
+  <section class="cite" id="cite">
+    <div class="lbl">How to cite</div>
+    {{ site.author.name | split: " " | last }}, {{ site.author.name | split: " " | first }}. &ldquo;{{ page.title }}.&rdquo; <i>{{ site.title }}: {{ site.tagline }}</i>, {{ page.date | date: "%B %Y" }}. {{ page.url | absolute_url }}.
+  </section>
+
+  <nav class="paper-nav" aria-label="Other papers">
+    {%- if page.previous %}<a href="{{ page.previous.url | relative_url }}">&larr; {{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+    {%- if page.next %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} &rarr;</a>{% endif %}
+  </nav>
+</article>

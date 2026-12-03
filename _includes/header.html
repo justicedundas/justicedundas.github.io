@@ -1,0 +1,23 @@
+{%- if page.layout == "paper" -%}
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a href="{{ '/' | relative_url }}">&larr; {{ site.title }}</a>
+    <span>Papers &middot; {{ page.date | date: "%Y" }}</span>
+  </div>
+</header>
+{%- else -%}
+<header class="wrap">
+  <div class="mast">
+    <div class="sup">{{ site.tagline }}</div>
+    <h1><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
+    <div class="sub">{{ site.subtitle }}</div>
+  </div>
+  <nav class="nav" aria-label="Site">
+    {%- assign here = page.url -%}
+    <a href="{{ '/' | relative_url }}" {% if here == "/" %}class="active" aria-current="page"{% endif %}>Papers</a>
+    <a href="{{ '/passages/' | relative_url }}" {% if here == "/passages/" %}class="active" aria-current="page"{% endif %}>By Passage</a>
+    <a href="{{ '/topics/' | relative_url }}" {% if here == "/topics/" %}class="active" aria-current="page"{% endif %}>By Topic</a>
+    <a href="{{ '/about/' | relative_url }}" {% if here == "/about/" %}class="active" aria-current="page"{% endif %}>About</a>
+  </nav>
+</header>
+{%- endif -%}

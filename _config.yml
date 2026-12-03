@@ -1,0 +1,62 @@
+# Site settings — edit these.
+title: Justice Dundas
+tagline: Essays & Papers in Theology
+subtitle: Scripture, doctrine, and the history of interpretation
+description: >-
+  Papers on theology and Bible passages, available to read online or
+  download as PDF.
+author:
+  name: Justice Dundas
+  # Shown on the About page when set. Leave blank to hide.
+  email: ""
+# Lines shown in the footer.
+licence: All papers released under CC BY-NC-ND 4.0
+motto: Soli Deo Gloria
+
+# Where the site lives. For a repository named my-portfolio this is
+# https://<user>.github.io/my-portfolio. The GitHub Actions workflow
+# overrides baseurl automatically, so these only matter for local preview.
+url: "https://justicedundas.github.io"
+baseurl: "/my-portfolio"
+
+collections:
+  papers:
+    output: true
+    permalink: /papers/:name/
+    sort_by: date
+
+defaults:
+  - scope:
+      path: ""
+      type: papers
+    values:
+      layout: paper
+  - scope:
+      path: ""
+    values:
+      layout: page
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  smart_quotes: ["lsquo", "rsquo", "ldquo", "rdquo"]
+  footnote_backlink: "&#8617;"
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
+feed:
+  # The posts feed is unused; papers are published at /feed.xml.
+  path: "/feed/posts.xml"
+  collections:
+    papers:
+      path: "/feed.xml"
+
+exclude:
+  - design-mockups
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules

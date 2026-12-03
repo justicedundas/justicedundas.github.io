@@ -1,0 +1,16 @@
+{%- comment -%} Expects `paper`. Optional `show_year` to print the year inline. {%- endcomment -%}
+<article class="entry">
+  <div class="cat">
+    {%- if paper.topics %}{{ paper.topics | first }}{% endif -%}
+    {%- if paper.book %} &middot; {{ paper.book }}{% endif -%}
+    {%- if include.show_year %} &middot; {{ paper.date | date: "%Y" }}{% endif -%}
+  </div>
+  <h3><a href="{{ paper.url | relative_url }}">{{ paper.title }}</a></h3>
+  {%- if paper.summary %}<p>{{ paper.summary }}</p>{% endif %}
+  <div class="meta">
+    {%- if paper.passage %}<span>{{ paper.passage }}</span>{% endif %}
+    {%- if paper.pages %}<span>{{ paper.pages }} pp.</span>{% endif %}
+    <a href="{{ paper.url | relative_url }}">Read online</a>
+    {%- if paper.pdf %}<a href="{{ paper.pdf | relative_url }}">PDF</a>{% endif %}
+  </div>
+</article>

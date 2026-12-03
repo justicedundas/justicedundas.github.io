@@ -1,0 +1,36 @@
+---
+layout: default
+title: By Passage
+permalink: /passages/
+---
+<p class="intro">Papers arranged in canonical order by the passage they treat.</p>
+{%- assign papers = site.papers | sort: "date" | reverse -%}
+{%- for t in site.data.books %}
+{%- assign in_testament = 0 -%}
+{%- for book in t.books -%}{%- assign hits = papers | where: "book", book -%}{%- if hits.size > 0 -%}{%- assign in_testament = in_testament | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- if in_testament > 0 %}
+<h2 class="sec">{{ t.testament }}</h2>
+{%- for book in t.books %}
+{%- assign hits = papers | where: "book", book -%}
+{%- if hits.size > 0 %}
+<div class="year">
+  <div class="y">{{ book }}</div>
+  <div>
+    {%- for paper in hits %}
+    {% include paper-entry.html paper=paper show_year=true %}
+    {%- endfor %}
+  </div>
+</div>
+{%- endif %}
+{%- endfor %}
+{%- endif %}
+{%- endfor %}
+{%- assign unplaced = papers | where_exp: "p", "p.book == nil" -%}
+{%- if unplaced.size > 0 %}
+<h2 class="sec">Thematic</h2>
+<div class="list">
+{%- for paper in unplaced %}
+{% include paper-entry.html paper=paper show_year=true %}
+{%- endfor %}
+</div>
+{%- endif %}

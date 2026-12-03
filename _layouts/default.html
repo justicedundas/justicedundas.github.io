@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {%- if page.title and page.url != "/" %}
+  <title>{{ page.title }} · {{ site.title }}</title>
+  {%- else %}
+  <title>{{ site.title }} · {{ site.tagline }}</title>
+  {%- endif %}
+  <meta name="description" content="{{ page.abstract | default: page.description | default: site.description | strip_newlines | strip | truncate: 300 }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="preload" href="{{ '/assets/fonts/eb-garamond-latin-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ '/assets/fonts/fonts.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  {%- if page.layout == "paper" %}
+  <meta property="og:type" content="article">
+  <meta name="citation_title" content="{{ page.title }}">
+  <meta name="citation_author" content="{{ site.author.name }}">
+  <meta name="citation_publication_date" content="{{ page.date | date: '%Y/%m/%d' }}">
+  {%- if page.pdf %}<meta name="citation_pdf_url" content="{{ page.pdf | absolute_url }}">{% endif %}
+  {%- endif %}
+  <meta property="og:title" content="{{ page.title | default: site.title }}">
+  <meta property="og:site_name" content="{{ site.title }}">
+</head>
+<body class="{{ page.layout }}">
+  <a class="skip" href="#main">Skip to content</a>
+  {% include header.html %}
+  <main id="main" class="wrap">
+    {{ content }}
+  </main>
+  {% include footer.html %}
+</body>
+</html>
