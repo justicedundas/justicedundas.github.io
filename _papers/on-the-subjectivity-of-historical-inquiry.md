@@ -3,7 +3,7 @@ title: "On the Subjectivity of Historical Inquiry"
 subtitle: "Whether the resurrection can be validated on historiographical grounds"
 date: 2026-04-08
 passage: "1 Corinthians 2:14"
-topics: [Hermeneutics, Historical Inquiry]
+topics: [Hermeneutics, Historiography]
 keywords: [historiography, historical Jesus, resurrection, natural theology, criteria of authenticity, Hume, Popper, inspiration]
 pages: 13
 pdf: /assets/papers/on-the-subjectivity-of-historical-inquiry.pdf
