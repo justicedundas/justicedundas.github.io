@@ -7,6 +7,7 @@ topics: [Hermeneutics, Historiography]
 keywords: [historiography, historical Jesus, resurrection, natural theology, criteria of authenticity, Hume, Popper, inspiration]
 pages: 13
 pdf: /assets/papers/on-the-subjectivity-of-historical-inquiry.pdf
+fulltext: on-the-subjectivity-of-historical-inquiry.md
 summary: >-
   Whether supernatural claims can be verified by historical method, and why
   the resurrection must be received as revealed rather than natural theology.

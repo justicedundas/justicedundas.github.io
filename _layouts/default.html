@@ -22,8 +22,70 @@
   <meta name="citation_publication_date" content="{{ page.date | date: '%Y/%m/%d' }}">
   {%- if page.pdf %}<meta name="citation_pdf_url" content="{{ page.pdf | absolute_url }}">{% endif %}
   {%- endif %}
-  <meta property="og:title" content="{{ page.title | default: site.title }}">
+  <meta name="author" content="{{ site.author.name }}">
+  <meta property="og:title" content="{% if page.title and page.url != "/" %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }} · {{ site.tagline }}{% endif %}">
   <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:description" content="{{ page.abstract | default: page.description | default: site.description | strip_newlines | strip | truncate: 300 }}">
+  <meta property="og:locale" content="en_CA">
+  <meta name="twitter:card" content="summary">
+  {%- if page.url == "/" or page.url == "/about/" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "{{ '/' | absolute_url }}#person",
+        "name": "{{ site.author.name }}",
+        "givenName": "{{ site.author.name | split: ' ' | first }}",
+        "familyName": "{{ site.author.name | split: ' ' | last }}",
+        "url": "{{ '/' | absolute_url }}",
+        "jobTitle": "Theological writer",
+        "description": "Dallas Theological Seminary graduate (ThM, 2023–26), former youth pastor, serving in Toronto, Canada. Author of papers on theology and Scripture.",
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Dallas Theological Seminary", "url": "https://www.dts.edu/" },
+        "address": { "@type": "PostalAddress", "addressLocality": "Toronto", "addressRegion": "ON", "addressCountry": "CA" },
+        "knowsAbout": ["Theology", "New Testament", "Pauline theology", "Hermeneutics", "Biblical exegesis"],
+        "sameAs": ["https://github.com/justicedundas"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "{{ '/' | absolute_url }}#website",
+        "url": "{{ '/' | absolute_url }}",
+        "name": "{{ site.title }}: {{ site.tagline }}",
+        "description": "{{ site.description | strip_newlines | strip }}",
+        "author": { "@id": "{{ '/' | absolute_url }}#person" },
+        "publisher": { "@id": "{{ '/' | absolute_url }}#person" },
+        "inLanguage": "en"
+      }
+    ]
+  }
+  </script>
+  {%- endif %}
+  {%- if page.layout == "paper" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": {{ page.title | jsonify }},
+    {%- if page.subtitle %}"alternativeHeadline": {{ page.subtitle | jsonify }},{% endif %}
+    "author": { "@type": "Person", "name": "{{ site.author.name }}", "url": "{{ '/' | absolute_url }}", "@id": "{{ '/' | absolute_url }}#person" },
+    "datePublished": "{{ page.date | date: '%Y-%m-%d' }}",
+    {%- if page.revised %}"dateModified": "{{ page.revised | date: '%Y-%m-%d' }}",{% endif %}
+    "url": "{{ page.url | absolute_url }}",
+    "mainEntityOfPage": "{{ page.url | absolute_url }}",
+    {%- if page.abstract %}"abstract": {{ page.abstract | strip_newlines | strip | jsonify }},{% endif %}
+    {%- if page.keywords %}"keywords": {{ page.keywords | join: ", " | jsonify }},{% endif %}
+    {%- if page.topics %}"about": {{ page.topics | jsonify }},{% endif %}
+    {%- if page.pdf %}"encoding": { "@type": "MediaObject", "contentUrl": "{{ page.pdf | absolute_url }}", "encodingFormat": "application/pdf" },{% endif %}
+    "isAccessibleForFree": true,
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "inLanguage": "en",
+    "isPartOf": { "@type": "WebSite", "name": "{{ site.title }}: {{ site.tagline }}", "url": "{{ '/' | absolute_url }}" },
+    "publisher": { "@type": "Person", "name": "{{ site.author.name }}" }
+  }
+  </script>
+  {%- endif %}
 </head>
 <body class="{{ page.layout }}">
   <a class="skip" href="#main">Skip to content</a>

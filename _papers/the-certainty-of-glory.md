@@ -8,6 +8,7 @@ topics: [New Testament, Pauline Theology, Exegesis, Soteriology]
 keywords: [Romans 8, eternal security, election, justification, intercession, love of God, agapē, assurance, textual criticism]
 pages: 18
 pdf: /assets/papers/the-certainty-of-glory-romans-8-31-39.pdf
+fulltext: the-certainty-of-glory.md
 summary: >-
   A phrase-by-phrase exegesis of Romans 8:31–39: the trial of the elect, in
   which no opposition, accusation, condemnation, or separation can stand

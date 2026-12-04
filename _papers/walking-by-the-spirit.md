@@ -8,6 +8,7 @@ topics: [New Testament, Pauline Theology, Exegesis, Sanctification]
 keywords: [Romans 8, flesh and Spirit, phroneō, mind-set, indwelling Spirit, two natures, simul iustus et peccator, sanctification, textual criticism]
 pages: 17
 pdf: /assets/papers/walking-by-the-spirit-romans-8-5-13.pdf
+fulltext: walking-by-the-spirit.md
 summary: >-
   A phrase-by-phrase exegesis of Romans 8:5–13: how the believer, indwelt by
   the Spirit, overcomes the flesh by fixing the mind on the things of the

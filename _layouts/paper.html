@@ -12,6 +12,7 @@ layout: default
     <p class="by"><b>{{ site.author.name }}</b> &nbsp;&middot;&nbsp; {{ page.date | date: "%B %Y" }}{% if page.pages %} &nbsp;&middot;&nbsp; {{ page.pages }} pages{% endif %}{% if page.revised %} &nbsp;&middot;&nbsp; revised {{ page.revised | date: "%B %Y" }}{% endif %}</p>
     <div class="actions">
       {%- if page.pdf %}<a class="btn primary" href="{{ page.pdf | relative_url }}">Download PDF</a>{% endif %}
+      {%- if page.fulltext %}<a class="btn" href="#full-text">Read online</a>{% endif %}
       <a class="btn" href="#cite">Cite</a>
     </div>
   </header>
@@ -32,6 +33,17 @@ layout: default
     <div class="lbl">How to cite</div>
     {{ site.author.name | split: " " | last }}, {{ site.author.name | split: " " | first }}. &ldquo;{{ page.title }}.&rdquo; <i>{{ site.title }}: {{ site.tagline }}</i>, {{ page.date | date: "%B %Y" }}. {{ page.url | absolute_url }}.
   </section>
+
+  {%- if page.fulltext %}
+  {%- capture fulltext %}{% include fulltext/{{ page.fulltext }} %}{% endcapture %}
+  <section class="fulltext" id="full-text">
+    <h2 class="sec">Full text</h2>
+    <p class="note">The complete paper, as submitted, set for reading online. Footnotes are collected under <a href="#fn:1">Notes</a> at the end; the <a href="{{ page.pdf | relative_url }}">PDF</a> preserves the original pagination.</p>
+    <div class="body">
+      {{ fulltext | markdownify }}
+    </div>
+  </section>
+  {%- endif %}
 
   <nav class="paper-nav" aria-label="Other papers">
     {%- if page.previous %}<a href="{{ page.previous.url | relative_url }}">&larr; {{ page.previous.title }}</a>{% else %}<span></span>{% endif %}

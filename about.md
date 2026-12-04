@@ -1,10 +1,15 @@
 ---
 title: About
 permalink: /about/
+description: >-
+  About Justice Dundas: Dallas Theological Seminary graduate (ThM, 2023–26),
+  former youth pastor, serving in Toronto, Canada, and author of papers on
+  theology and Scripture.
 ---
 
-I am a graduate of Dallas Theological Seminary (2023–26) and a former youth
-pastor, now actively serving the Lord in Toronto, Canada. I write papers on
+I am Justice Dundas, a graduate of Dallas Theological Seminary, where I
+earned a Master of Theology (ThM, 2023–26). I am a former youth pastor, now
+actively serving the Lord in Toronto, Canada. I write papers on
 Scripture and Christian doctrine, with a particular interest in the prophets,
 Paul, and the early church's reading of both.
 

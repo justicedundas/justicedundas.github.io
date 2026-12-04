@@ -112,6 +112,23 @@ h2.sec::before, h2.sec::after { content: ""; flex: 1; border-top: 1px solid var(
 .footnotes li { margin-bottom: 6px; }
 .footnotes p { margin: 0; display: inline; text-align: left; }
 .reversefootnote { margin-left: 4px; color: var(--muted); font-size: .9em; }
+.fulltext { margin-top: 56px; border-top: 3px double var(--ink); padding-top: 22px; }
+.fulltext h2.sec { margin: 0 0 8px; }
+.fulltext .note { font-size: 16px; color: var(--muted); margin: 0 0 8px; }
+.fulltext .body { margin-top: 24px; }
+.fulltext .body h2:first-of-type + p::first-letter { float: none; font-size: inherit; line-height: inherit; padding: 0; color: inherit; }
+.fulltext .body > p:first-child::first-letter { float: left; font-size: 3.6em; line-height: .85; padding: 6px 10px 0 0; color: var(--accent); }
+.body ul.outline { list-style: none; padding-left: 0; margin: 0 0 1em; }
+.body ul.outline ul.outline { padding-left: 1.8em; margin: 0; }
+.body ul.outline li { position: relative; padding-left: 2.4em; margin: 0 0 .35em; text-align: left; }
+.body ul.outline li .olbl { position: absolute; left: 0; width: 2em; text-align: right; color: var(--accent); }
+.body p.clauses { text-align: left; text-indent: 0; line-height: 1.7; }
+.body figure { margin: 24px 0; }
+.body figure img { display: block; width: 100%; border: 1px solid var(--rule); background: #fff; }
+.body figcaption { font-size: 15px; color: var(--muted); margin-top: 8px; text-align: center; }
+.body h2 + ul.outline, .body h2 + p.clauses { margin-top: 10px; }
+.footnotes { position: relative; }
+.body .footnotes p { text-indent: 0; }
 .cite { margin-top: 40px; background: var(--paper-2); padding: 18px 22px; font-size: 16px; }
 .paper-nav { display: flex; justify-content: space-between; gap: 20px; margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--rule); font-size: 16px; color: var(--muted); }
 .paper-nav a:last-child { text-align: right; }

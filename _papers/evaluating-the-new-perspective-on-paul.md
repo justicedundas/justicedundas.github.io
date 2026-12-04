@@ -8,6 +8,7 @@ topics: [Pauline Theology, New Perspective on Paul, Romans, New Testament]
 keywords: [New Perspective on Paul, E. P. Sanders, N. T. Wright, James Dunn, covenantal nomism, works of the law, justification, penal substitution, Second Temple Judaism, Pharisees]
 pages: 18
 pdf: /assets/papers/evaluating-the-new-perspective-on-paul.pdf
+fulltext: evaluating-the-new-perspective-on-paul.md
 summary: >-
   A critical assessment of the New Perspective's reading of Second Temple
   Judaism, "works of the law," justification, and the atonement, arguing that

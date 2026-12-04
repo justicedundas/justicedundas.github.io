@@ -8,6 +8,7 @@ topics: [Spiritual Formation, Sanctification, New Testament, Hebrews]
 keywords: [Hebrews 5, spiritual maturity, milk and solid food, carnal and spiritual, renewal of the mind, sanctification, two natures, discernment, 1 Corinthians 3, Romans 8]
 pages: 23
 pdf: /assets/papers/measuring-spiritual-maturity-hebrews-5-11-14.pdf
+fulltext: measuring-spiritual-maturity.md
 summary: >-
   What spiritual maturity is and how it is measured, read through the
   warning of Hebrews 5:11–14 and its parallels in 1 Corinthians 3 and

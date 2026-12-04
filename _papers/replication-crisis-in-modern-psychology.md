@@ -7,6 +7,7 @@ topics: [Integrative Psychology, Science and Theology, Biblical Authority]
 keywords: [replication crisis, reproducibility, psychology, materialism, substance dualism, depression, anxiety, serotonin hypothesis, Kierkegaard, peace]
 pages: 12
 pdf: /assets/papers/replication-crisis-in-modern-psychology.pdf
+fulltext: replication-crisis-in-modern-psychology.md
 summary: >-
   Why the collapse of reproducibility in psychological research exposes the
   materialist assumptions beneath secular treatment of depression and
