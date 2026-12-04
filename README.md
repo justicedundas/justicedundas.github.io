@@ -47,9 +47,6 @@ at the end of the file; they are rendered under a "Notes" heading. Block
 quotations can carry a source with `<cite>Isaiah 53:4</cite>` on the last
 line of the quote.
 
-The three files currently in `_papers/` are samples with placeholder PDFs.
-Delete them when you add your own.
-
 ## Site settings
 
 Edit `_config.yml` to change the name, tagline, subtitle, description,
