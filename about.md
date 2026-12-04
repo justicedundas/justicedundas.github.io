@@ -1,5 +1,5 @@
 ---
-title: About
+title: About Justice Dundas
 permalink: /about/
 description: >-
   About Justice Dundas: Dallas Theological Seminary graduate (ThM, 2023–26),
@@ -13,8 +13,9 @@ actively serving the Lord in Toronto, Canada. I write papers on
 Scripture and Christian doctrine, with a particular interest in the prophets,
 Paul, and the early church's reading of both.
 
-The papers collected here were written over several years of study and are
-offered for readers who enjoy slow, careful attention to the text. Each paper
+The papers collected here by Justice Dundas were written over several years
+of study and are offered for readers who enjoy slow, careful attention to the
+text. Each paper
 can be read online or downloaded as a typeset PDF. Corrections and
 conversation are welcome.
 

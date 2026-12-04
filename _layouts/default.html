@@ -3,7 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {%- if page.title and page.url != "/" %}
+  {%- if page.title and page.url != "/" and page.title contains site.title %}
+  <title>{{ page.title }} · {{ site.tagline }}</title>
+  {%- elsif page.title and page.url != "/" %}
   <title>{{ page.title }} · {{ site.title }}</title>
   {%- else %}
   <title>{{ site.title }} · {{ site.tagline }}</title>
