@@ -92,6 +92,8 @@ h2.sec::before, h2.sec::after { content: ""; flex: 1; border-top: 1px solid var(
 .body { margin-top: 44px; }
 .body h2 { font-weight: 500; font-size: 15px; letter-spacing: .2em; text-transform: uppercase; margin: 44px 0 14px; text-align: center; }
 .body h3 { font-weight: 500; font-style: italic; font-size: 21px; margin: 32px 0 10px; }
+.body h4 { font-weight: 500; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; margin: 26px 0 8px; color: var(--muted, #666); }
+.body h3 + p, .body h4 + p { text-indent: 0; }
 .body p { margin: 0 0 1em; text-align: justify; hyphens: auto; }
 .body p + p { text-indent: 1.6em; }
 .body h2:first-of-type + p::first-letter { float: left; font-size: 3.6em; line-height: .85; padding: 6px 10px 0 0; color: var(--accent); }
