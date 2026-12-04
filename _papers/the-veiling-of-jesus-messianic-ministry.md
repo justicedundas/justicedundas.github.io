@@ -10,9 +10,9 @@ pages: 8
 pdf: /assets/papers/the-veiling-of-jesus-messianic-ministry.pdf
 fulltext: the-veiling-of-jesus-messianic-ministry.md
 summary: >-
-  Argues that nothing in Christ’s early ministry authenticates Him as the
-  Messianic King or brings in the kingdom: His works were done by the Spirit,
-  were matched by earlier prophets, and await vindication at the resurrection.
+  Argues that Christ’s claim to be the Messiah and the Son of God was
+  ultimately vindicated in His resurrection, not in His works: nothing in His
+  early ministry authenticates Him as King or brings in the kingdom.
 abstract: >-
   Matthew presents the strongest identification of Christ as King, and
   inaugurated eschatology leans on His early ministry as proof that the
@@ -26,9 +26,10 @@ abstract: >-
   (John 5:19; Phil 2:5–11), and stands positionally lower than the angels
   (Heb 2:5–9). The wavering faith of John the Baptist (Matt 11:1–3) and
   Christ’s answer from Isaiah show that His early ministry established, at
-  most, the status of a prophet and the offer of the kingdom. His claims are
-  authenticated only by the resurrection and the Father’s acceptance of His
-  sacrifice, so the church still lives in the not yet.
+  most, the status of a prophet and the offer of the kingdom. His claim to
+  be the Messiah and the Son of God was ultimately vindicated in His
+  resurrection, not in His works: the Father’s acceptance of His sacrifice
+  authenticated Him, and the church still lives in the not yet.
 ---
 
 Written for BE5510 (The Life of Christ on Earth) at Dallas Theological
