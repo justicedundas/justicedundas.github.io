@@ -145,6 +145,14 @@ h2.sec::before, h2.sec::after { content: ""; flex: 1; border-top: 1px solid var(
 .body ul.outline li .olbl { position: absolute; left: 0; width: 2em; text-align: right; color: var(--accent); }
 .body p.clauses { text-align: left; text-indent: 0; line-height: 1.7; }
 .body figure { margin: 24px 0; }
+.body .psalm { margin: 8px 0 20px; }
+.body p.vs { position: relative; text-indent: 0; text-align: left; padding-left: 2.4em; margin: 0 0 .7em; line-height: 1.6; }
+.body p.vs.stanza { margin-top: 1.6em; }
+.body p.vs .vn { position: absolute; left: 0; width: 1.6em; text-align: right; font-weight: 600; color: var(--accent); }
+.body p.vs .in { display: inline-block; width: 1.8em; }
+.body table.plain { border-collapse: collapse; margin: 12px 0 24px; font-size: .95em; }
+.body table.plain td { padding: 3px 28px 3px 0; vertical-align: top; }
+.body table.plain td.sub { padding-left: 1.6em; }
 .body figure img { display: block; width: 100%; border: 1px solid var(--rule); background: #fff; }
 .body figcaption { font-size: 15px; color: var(--muted); margin-top: 8px; text-align: center; }
 .body h2 + ul.outline, .body h2 + p.clauses { margin-top: 10px; }
