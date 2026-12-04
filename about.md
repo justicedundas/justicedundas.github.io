@@ -3,13 +3,15 @@ title: About Justice Dundas
 permalink: /about/
 description: >-
   About Justice Dundas: Dallas Theological Seminary graduate (ThM, 2023–26),
-  former youth pastor, serving in Toronto, Canada, and author of papers on
-  theology and Scripture.
+  former youth pastor and former OHL and QMJHL hockey player, serving in
+  Toronto, Canada, author of papers on theology and Scripture, and builder
+  of LexMorph for biblical language proficiency.
 ---
 
 I am Justice Dundas, a graduate of Dallas Theological Seminary, where I
-earned a Master of Theology (ThM, 2023–26). I am a former youth pastor, now
-actively serving the Lord in Toronto, Canada. I write papers on
+earned a Master of Theology (ThM, 2023–26). I am a former youth pastor and a
+former hockey player in the OHL and QMJHL, now actively serving the Lord in
+Toronto, Canada. I write papers on
 Scripture and Christian doctrine, with a particular interest in the prophets,
 Paul, and the early church's reading of both.
 
@@ -18,6 +20,9 @@ of study and are offered for readers who enjoy slow, careful attention to the
 text. Each paper
 can be read online or downloaded as a typeset PDF. Corrections and
 conversation are welcome.
+
+I also built, and continue to develop, [LexMorph](https://www.lexmorph.com),
+a tool to help students of Scripture grow in biblical language proficiency.
 
 {% if site.author.email and site.author.email != "" %}
 ## Contact
