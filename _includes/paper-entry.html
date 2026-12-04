@@ -2,7 +2,7 @@
 <article class="entry">
   <div class="cat">
     {%- if paper.topics %}{{ paper.topics | first }}{% endif -%}
-    {%- if paper.book %} &middot; {{ paper.book }}{% endif -%}
+    {%- if paper.book %} &middot; {{ paper.book | join: " &amp; " }}{% endif -%}
     {%- if include.show_year %} &middot; {{ paper.date | date: "%Y" }}{% endif -%}
   </div>
   <h3><a href="{{ paper.url | relative_url }}">{{ paper.title }}</a></h3>
