@@ -13,11 +13,11 @@ author:
 licence: All papers released under CC BY-NC-ND 4.0
 motto: Soli Deo Gloria
 
-# Where the site lives. For a repository named my-portfolio this is
-# https://<user>.github.io/my-portfolio. The GitHub Actions workflow
-# overrides baseurl automatically, so these only matter for local preview.
+# Where the site lives. The repository is named justicedundas.github.io, so
+# the site is served from the root of that domain. If you add a custom
+# domain, change url to it (for example "https://example.com").
 url: "https://justicedundas.github.io"
-baseurl: "/my-portfolio"
+baseurl: ""
 
 collections:
   papers:
