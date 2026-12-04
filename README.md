@@ -11,7 +11,7 @@ A static site for publishing papers on theology and Bible passages, built with
    **GitHub Actions**.
 3. Every push to `main` now runs `.github/workflows/pages.yml`, which builds
    the site and deploys it. The site appears at
-   `https://justicedundas.github.io/`. If you rename the repository
+   `https://justicedundas.com/`. If you rename the repository
    to `<username>.github.io` it will be served from the root instead; the
    workflow works out the correct base path either way.
 

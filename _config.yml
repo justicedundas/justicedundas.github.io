@@ -16,7 +16,7 @@ motto: Soli Deo Gloria
 # Where the site lives. The repository is named justicedundas.github.io, so
 # the site is served from the root of that domain. If you add a custom
 # domain, change url to it (for example "https://example.com").
-url: "https://justicedundas.github.io"
+url: "https://justicedundas.com"
 baseurl: ""
 
 collections:
