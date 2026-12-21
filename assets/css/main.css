@@ -69,6 +69,13 @@ h2.sec::before, h2.sec::after { content: ""; flex: 1; border-top: 1px solid var(
 .prose h2 { font-weight: 500; font-size: 15px; letter-spacing: .2em; text-transform: uppercase; margin: 40px 0 12px; }
 .prose a { border-bottom: 1px solid var(--rule); }
 
+/* Blog post page: set like a paper, without the apparatus */
+.post-head .by { margin-bottom: 36px; }
+.post .body > p:first-of-type::first-letter { float: left; font-size: 3.6em; line-height: .85; padding: 6px 10px 0 0; color: var(--accent); }
+.post .body h2 { text-align: left; }
+.post .body h2:first-of-type + p::first-letter { float: none; font-size: inherit; line-height: inherit; padding: 0; color: inherit; }
+.entry .cat time { color: var(--muted); letter-spacing: .08em; text-transform: none; font-size: 14px; }
+
 /* Paper page */
 .topbar { border-bottom: 1px solid var(--rule); font-size: 13px; letter-spacing: .2em; text-transform: uppercase; }
 .topbar-in { display: flex; justify-content: space-between; padding-top: 16px; padding-bottom: 16px; }

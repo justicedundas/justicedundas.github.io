@@ -1,0 +1,33 @@
+---
+layout: default
+title: Personal Blog
+permalink: /blog/
+description: >-
+  Occasional personal writing by Justice Dundas: notes on faith, ministry,
+  study, and life, alongside the papers.
+---
+<p class="intro">Occasional personal writing, alongside the papers: notes on faith, ministry, study, and life.</p>
+
+{%- assign posts = site.posts | sort: "date" | reverse -%}
+{%- if posts.size > 0 %}
+<h2 class="sec">Posts</h2>
+{%- assign years = posts | group_by_exp: "p", "p.date | date: '%Y'" -%}
+{%- for year in years %}
+<div class="year">
+  <div class="y">{{ year.name }}</div>
+  <div>
+    {%- for post in year.items %}
+    <article class="entry">
+      <div class="cat"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %B %Y" }}</time></div>
+      <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+      {%- if post.description %}<p>{{ post.description }}</p>{% endif %}
+      <div class="meta"><a href="{{ post.url | relative_url }}">Read</a></div>
+    </article>
+    {%- endfor %}
+  </div>
+</div>
+{%- endfor %}
+{%- else %}
+<h2 class="sec">Posts</h2>
+<p class="intro">Nothing here yet. The first post will appear when it is written.</p>
+{%- endif %}

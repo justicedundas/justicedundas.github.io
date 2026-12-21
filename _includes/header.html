@@ -1,8 +1,8 @@
-{%- if page.layout == "paper" -%}
+{%- if page.layout == "paper" or page.layout == "post" -%}
 <header class="topbar">
   <div class="wrap topbar-in">
     <a href="{{ '/' | relative_url }}">&larr; {{ site.title }}</a>
-    <span>Papers &middot; {{ page.date | date: "%Y" }}</span>
+    <span>{% if page.layout == "post" %}Personal blog{% else %}Papers{% endif %} &middot; {{ page.date | date: "%Y" }}</span>
   </div>
 </header>
 {%- else -%}
@@ -15,8 +15,7 @@
   <nav class="nav" aria-label="Site">
     {%- assign here = page.url -%}
     <a href="{{ '/' | relative_url }}" {% if here == "/" %}class="active" aria-current="page"{% endif %}>Papers</a>
-    <a href="{{ '/passages/' | relative_url }}" {% if here == "/passages/" %}class="active" aria-current="page"{% endif %}>By Passage</a>
-    <a href="{{ '/topics/' | relative_url }}" {% if here == "/topics/" %}class="active" aria-current="page"{% endif %}>By Topic</a>
+    <a href="{{ '/blog/' | relative_url }}" {% if here == "/blog/" %}class="active" aria-current="page"{% endif %}>Personal Blog</a>
     <a href="{{ '/about/' | relative_url }}" {% if here == "/about/" %}class="active" aria-current="page"{% endif %}>About</a>
   </nav>
 </header>

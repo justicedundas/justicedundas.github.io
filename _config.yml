@@ -25,12 +25,19 @@ collections:
     permalink: /papers/:name/
     sort_by: date
 
+permalink: /blog/:title/
+
 defaults:
   - scope:
       path: ""
       type: papers
     values:
       layout: paper
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
   - scope:
       path: ""
     values:
@@ -47,8 +54,8 @@ plugins:
   - jekyll-sitemap
 
 feed:
-  # The posts feed is unused; papers are published at /feed.xml.
-  path: "/feed/posts.xml"
+  # Blog posts are published at /blog/feed.xml; papers at /feed.xml.
+  path: "/blog/feed.xml"
   collections:
     papers:
       path: "/feed.xml"

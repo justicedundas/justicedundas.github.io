@@ -31,7 +31,7 @@ title: "The Suffering Servant and the Shape of Isaiah 53"   # required
 subtitle: "Vicarious suffering in the fourth Servant Song"    # optional
 date: 2026-03-01            # required; controls ordering and the year shown
 revised: 2026-05-14         # optional
-book: Isaiah                # optional; must match a name in _data/books.yml
+book: Isaiah                # optional; one book, or a list such as [Matthew, Luke]
 passage: "Isaiah 52:13–53:12"
 topics: [Old Testament, Atonement]   # first topic is shown in the list label
 keywords: [Isaiah 53, Servant Songs] # optional; printed under the abstract
@@ -46,6 +46,26 @@ Footnotes use the Markdown syntax `[^1]` in the text and `[^1]: Note text.`
 at the end of the file; they are rendered under a "Notes" heading. Block
 quotations can carry a source with `<cite>Isaiah 53:4</cite>` on the last
 line of the quote.
+
+## Adding a blog post
+
+1. Create a Markdown file in `_posts/` named `YYYY-MM-DD-slug.md`, for
+   example `_posts/2026-12-21-first-snow.md`. The slug becomes the URL, so
+   that post is published at `/blog/first-snow/`. The date in the file name
+   sets the post's date.
+2. Begin the file with front matter, then write the post in Markdown:
+
+```yaml
+---
+title: "First Snow"                 # required
+description: One sentence shown in the list and in search results.  # optional
+---
+```
+
+Footnotes work as in the papers. A template is in `_drafts/post-template.md`;
+copy it into `_posts/` with a dated file name to start a post. Files left in
+`_drafts/` are not published. The posts are listed, newest first, at `/blog/`,
+and syndicated at `/blog/feed.xml`.
 
 ## Site settings
 
@@ -71,5 +91,4 @@ Then open `http://localhost:4000/`.
 - `assets/css/main.css`: all styling; colours are CSS variables at the top,
   with a dark-mode set that follows the reader's system preference.
 - `assets/fonts/`: EB Garamond, self-hosted under the SIL Open Font License.
-- `_data/books.yml`: canonical book order used by the "By Passage" page.
 - `design-mockups/`: the five layout options that were considered first.
