@@ -41,6 +41,7 @@ See the email chain below. If Bock is unwilling to make the necessary changes, t
 
 > At the very least, let us stop hero worshipping and giving credence to idiots that have slips of paper. All believers are indwelt by the Spirit and guided into truth, stop relying on self-serving clowns who are incapable of backing up their positions, just because they have a title. It's embarrassing.
 
+Note: my response to the final email below was that I had yet to receive anything warranting a response. This was Bock's complaint - he changed his theology every discussion but was frustrated that I never had. Pure stupidity. 
 ---
 
 ## Email Correspondence
