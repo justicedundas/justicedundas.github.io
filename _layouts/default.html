@@ -118,5 +118,8 @@
     {{ content }}
   </main>
   {% include footer.html %}
+  {%- if jekyll.environment == "production" %}
+  <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a5794f10f0e44bc8809997129b1420d6"}'></script><!-- End Cloudflare Web Analytics -->
+  {%- endif %}
 </body>
 </html>
