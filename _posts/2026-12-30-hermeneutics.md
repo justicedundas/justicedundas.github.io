@@ -2,9 +2,9 @@
 title: "Hermeneutics"
 description: "Quick overview on the postmodern turn towards premodern hermeneutics"
 ---
-# Stupidity of the Systematic Theology Dept. 
+# Stupidity of the Postliberal/Postmodern Hermeneutics 
 
-*How the influence of postliberal theology, and postmodernism more broadly is motivating premodern hermeneutics*
+*How the influence of postliberal theology, and postmodernism more broadly is motivating premodern hermeneutics in the Systematic Theology Dept.*
 
 ---
 
